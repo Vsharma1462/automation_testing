@@ -1,0 +1,201 @@
+{
+  "stats": {
+    "suites": 2,
+    "tests": 5,
+    "passes": 5,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-08-14T06:45:41.543Z",
+    "end": "2025-08-14T06:46:45.395Z",
+    "duration": 63852,
+    "testsRegistered": 5,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "58cba844-fdfc-4fce-94e5-b1c69c68ba91",
+      "title": "",
+      "fullFile": "cypress\\e2e\\test1.cy.js",
+      "file": "cypress\\e2e\\test1.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "c8d7cd61-ec89-4671-b320-a97730fdf36b",
+          "title": "Login Tests",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Login with valid data",
+              "fullTitle": "Login Tests Login with valid data",
+              "timedOut": null,
+              "duration": 31707,
+              "state": "passed",
+              "speed": "slow",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://automationexercise.com/login');\ncy.get('input[name=\"email\"]').first().type('vs1462360@gmail.com');\ncy.get('input[name=\"password\"]').type('Vs1462360@');\ncy.xpath('//*[@id=\"form\"]/div/div/div[1]/div/form/button').click();\ncy.contains('Logout').should('be.visible');\ncy.log('Valid login successful');",
+              "err": {},
+              "uuid": "2a5fb413-31f0-4d8e-b754-d66d843a1cb5",
+              "parentUUID": "c8d7cd61-ec89-4671-b320-a97730fdf36b",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Login with invalid data",
+              "fullTitle": "Login Tests Login with invalid data",
+              "timedOut": null,
+              "duration": 5731,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('https://automationexercise.com/login');\ncy.get('input[name=\"email\"]').first().type('vikash@gmail');\ncy.get('input[name=\"password\"]').type('12345');\ncy.xpath('//*[@id=\"form\"]/div/div/div[1]/div/form/button').click();\ncy.contains('Your email or password is incorrect!').should('be.visible');\ncy.log('Invalid login error message shown');",
+              "err": {},
+              "uuid": "25a323af-641d-45e5-bca4-9e6073b9e293",
+              "parentUUID": "c8d7cd61-ec89-4671-b320-a97730fdf36b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "2a5fb413-31f0-4d8e-b754-d66d843a1cb5",
+            "25a323af-641d-45e5-bca4-9e6073b9e293"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 37438,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        },
+        {
+          "uuid": "34e9ca35-b228-4d0f-89b3-4a2693ca5a34",
+          "title": "Automation Exercise - Signup Tests",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Signup with valid data",
+              "fullTitle": "Automation Exercise - Signup Tests Signup with valid data",
+              "timedOut": null,
+              "duration": 7885,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#form form[action=\"/signup\"] input[name=\"name\"]').type('Vikash Sharma');\ncy.get('#form form[action=\"/signup\"] input[name=\"email\"]').type('vikash_' + Date.now() + '@test.com');\ncy.get('#form form[action=\"/signup\"] button[type=\"submit\"]').click();\n// Expect the page to contain \"Enter Account Information\"\ncy.contains('Enter Account Information').should('be.visible');",
+              "err": {},
+              "uuid": "2fb145fc-49cb-48a4-b3bd-0a31262e335a",
+              "parentUUID": "34e9ca35-b228-4d0f-89b3-4a2693ca5a34",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Signup with existing email",
+              "fullTitle": "Automation Exercise - Signup Tests Signup with existing email",
+              "timedOut": null,
+              "duration": 6642,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#form form[action=\"/signup\"] input[name=\"name\"]').type('Vikash Sharma');\ncy.get('#form form[action=\"/signup\"] input[name=\"email\"]').type('vs1462360@gmail.com');\ncy.get('#form form[action=\"/signup\"] button[type=\"submit\"]').click();\n// Expect error message\ncy.contains('Email Address already exist!').should('be.visible');",
+              "err": {},
+              "uuid": "b525bfaa-6464-4ff2-8acf-76d0ca0862f1",
+              "parentUUID": "34e9ca35-b228-4d0f-89b3-4a2693ca5a34",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Signup with empty fields",
+              "fullTitle": "Automation Exercise - Signup Tests Signup with empty fields",
+              "timedOut": null,
+              "duration": 1920,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.get('#form form[action=\"/signup\"] button[type=\"submit\"]').click();\n// Cypress will validate the browser's HTML5 validation\ncy.get('#form form[action=\"/signup\"] input[name=\"name\"]').then($input => {\n  expect($input[0].validationMessage).to.not.be.empty;\n});",
+              "err": {},
+              "uuid": "271cf977-41d1-4aa4-ac3b-a063b3555e4b",
+              "parentUUID": "34e9ca35-b228-4d0f-89b3-4a2693ca5a34",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "2fb145fc-49cb-48a4-b3bd-0a31262e335a",
+            "b525bfaa-6464-4ff2-8acf-76d0ca0862f1",
+            "271cf977-41d1-4aa4-ac3b-a063b3555e4b"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 16447,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.2.0"
+    }
+  }
+}
